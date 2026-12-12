@@ -43,7 +43,7 @@
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary">Lihat Pengalaman</a>
-            <a href="CV Josua sidebang.webp" download="CV-Josua-Delpiero-Sidebang.webp" class="btn btn-secondary">Download CV</a>
+            <button type="button" id="open-cv-btn" class="btn btn-secondary">Lihat CV</button>
           </div>
         </div>
         <div class="hero-sidebar">
@@ -287,6 +287,23 @@
       <a href="#about" class="back-to-top">Kembali ke atas &uarr;</a>
     </div>
   </footer>
+
+  <!-- Modal Pratinjau CV -->
+  <div id="cv-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title" hidden>
+    <div class="modal-backdrop" id="cv-modal-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="cv-modal-title">CV — Josua Delpiero Sidebang</h3>
+        <div class="modal-actions">
+          <a href="CV Josua sidebang.webp" download="CV-Josua-Delpiero-Sidebang.webp" class="btn btn-primary btn-sm">Download CV</a>
+          <button type="button" id="close-cv-btn" class="modal-close" aria-label="Tutup pratinjau CV">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <img src="CV Josua sidebang.webp" alt="CV Josua Delpiero Sidebang" />
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

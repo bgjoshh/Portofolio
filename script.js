@@ -38,3 +38,31 @@ filterButtons.forEach((btn) => {
     });
   });
 });
+
+// Modal pratinjau CV
+const openCvBtn = document.getElementById('open-cv-btn');
+const closeCvBtn = document.getElementById('close-cv-btn');
+const cvModal = document.getElementById('cv-modal');
+const cvBackdrop = document.getElementById('cv-modal-backdrop');
+
+function openCvModal() {
+  if (!cvModal) return;
+  cvModal.hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+
+function closeCvModal() {
+  if (!cvModal) return;
+  cvModal.hidden = true;
+  document.body.style.overflow = '';
+}
+
+if (openCvBtn) openCvBtn.addEventListener('click', openCvModal);
+if (closeCvBtn) closeCvBtn.addEventListener('click', closeCvModal);
+if (cvBackdrop) cvBackdrop.addEventListener('click', closeCvModal);
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && cvModal && !cvModal.hidden) {
+    closeCvModal();
+  }
+});
