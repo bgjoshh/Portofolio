@@ -102,6 +102,9 @@ body {
 /* Hero / About */
 .hero {
   padding: 5rem 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.85)), url('bg.jpeg');
+  background-size: cover;
+  background-position: center;
 }
 
 .hero-grid {
