@@ -65,4 +65,36 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && cvModal && !cvModal.hidden) {
     closeCvModal();
   }
+  if (e.key === 'Escape' && imageModal && !imageModal.hidden) {
+    closeImageModal();
+  }
 });
+
+// Modal pratinjau foto / sertifikat saat gambar diklik
+const imageModal = document.getElementById('image-modal');
+const imageModalImg = document.getElementById('image-modal-img');
+const imageModalTitle = document.getElementById('image-modal-title');
+const closeImageBtn = document.getElementById('close-image-btn');
+const imageBackdrop = document.getElementById('image-modal-backdrop');
+
+function openImageModal(src, alt) {
+  if (!imageModal || !imageModalImg) return;
+  imageModalImg.src = src;
+  imageModalImg.alt = alt || 'Pratinjau Gambar';
+  if (imageModalTitle) imageModalTitle.textContent = alt || 'Pratinjau Gambar';
+  imageModal.hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+
+function closeImageModal() {
+  if (!imageModal) return;
+  imageModal.hidden = true;
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.project-thumb img').forEach((img) => {
+  img.addEventListener('click', () => openImageModal(img.src, img.alt));
+});
+
+if (closeImageBtn) closeImageBtn.addEventListener('click', closeImageModal);
+if (imageBackdrop) imageBackdrop.addEventListener('click', closeImageModal);

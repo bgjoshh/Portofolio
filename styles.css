@@ -446,6 +446,7 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
+  cursor: zoom-in;
 }
 
 .project-body {
