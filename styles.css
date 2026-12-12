@@ -251,6 +251,10 @@ body {
   background: #16a34a;
 }
 
+.contact-icon-lynk {
+  background: #2563eb;
+}
+
 .contact-name {
   font-weight: 600;
   font-size: 0.92rem;
