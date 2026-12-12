@@ -5,6 +5,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Josua Delpiero Sidebang — Portofolio</title>
+  <meta name="description" content="Portofolio Josua Delpiero Sidebang — Mahasiswa S1 Bisnis Digital UNIMED dengan minat pada Fintech, Investasi, Artificial Intelligence, dan Analisis Data." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Josua Delpiero Sidebang — Portofolio" />
+  <meta property="og:description" content="Mahasiswa S1 Bisnis Digital UNIMED • Fintech, AI, Investasi &amp; Analisis Data." />
+  <meta property="og:image" content="https://bgjoshh.github.io/Portofolio/pp.jpeg" />
+  <meta property="og:url" content="https://bgjoshh.github.io/Portofolio/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -24,17 +30,16 @@
         <a href="#about">Tentang Saya</a>
         <a href="#skills">Keahlian</a>
         <a href="#projects">Pengalaman &amp; Kegiatan</a>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Ganti tema gelap/terang">🌙</button>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- Hero & Tentang Saya -->
-    <section id="about" class="hero">
-      <div class="hero-banner" aria-hidden="true"></div>
-      <div class="container hero-grid">
+  <main class="container page-layout">
+    <div class="main-column">
+      <!-- Hero & Tentang Saya -->
+      <section id="about" class="hero">
         <div class="hero-text">
-          <p class="badge">Halo, saya</p>
           <h1>Josua Delpiero Sidebang</h1>
           <p class="subtitle">Mahasiswa S1 Bisnis Digital UNIMED &bull; Fintech, AI &amp; Analisis Data</p>
           <p class="bio">
@@ -47,66 +52,10 @@
             <button type="button" id="open-cv-btn" class="btn btn-secondary">Lihat CV</button>
           </div>
         </div>
-        <div class="hero-sidebar">
-          <div class="hero-card">
-            <img src="pp.jpeg" alt="Foto Profil Josua Delpiero Sidebang" class="avatar-photo" />
-            <div class="info-list">
-              <div class="info-item">
-                <span class="info-label">Pendidikan</span>
-                <span class="info-value">S1 Bisnis Digital UNIMED</span>
-              </div>
-              <div class="info-item">
-                <span class="info-label">Lokasi</span>
-                <span class="info-value">Percut Sei Tuan, Indonesia</span>
-              </div>
-              <div class="info-item">
-                <span class="info-label">Email</span>
-                <span class="info-value">josuadelpiero20@gmail.com</span>
-              </div>
-              <div class="info-item">
-                <span class="info-label">Telepon</span>
-                <span class="info-value">+62 882 6296 1006</span>
-              </div>
-            </div>
-          </div>
+      </section>
 
-          <div class="contact-links-card">
-            <a href="https://www.instagram.com/joosdbg" target="_blank" rel="noopener" class="contact-link-item">
-              <span class="contact-link-left">
-                <span class="contact-icon contact-icon-ig" aria-hidden="true">IG</span>
-                <span class="contact-name">Instagram</span>
-              </span>
-              <span class="contact-handle">@joosdbg &rsaquo;</span>
-            </a>
-            <a href="mailto:josuadelpiero20@gmail.com" class="contact-link-item">
-              <span class="contact-link-left">
-                <span class="contact-icon contact-icon-mail" aria-hidden="true">M</span>
-                <span class="contact-name">Email</span>
-              </span>
-              <span class="contact-handle">Gmail &rsaquo;</span>
-            </a>
-            <a href="https://wa.me/6288262961006" target="_blank" rel="noopener" class="contact-link-item">
-              <span class="contact-link-left">
-                <span class="contact-icon contact-icon-wa" aria-hidden="true">WA</span>
-                <span class="contact-name">WhatsApp</span>
-              </span>
-              <span class="contact-handle">+62 882 6296 1006 &rsaquo;</span>
-            </a>
-            <a href="https://lynk.id/josmiley" target="_blank" rel="noopener" class="contact-link-item">
-              <span class="contact-link-left">
-                <span class="contact-icon contact-icon-lynk" aria-hidden="true">LY</span>
-                <span class="contact-name">Lynk.id</span>
-              </span>
-              <span class="contact-handle">josmiley &rsaquo;</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Keahlian -->
-    <section id="skills" class="section section-alt">
-      <div class="container">
+      <!-- Keahlian -->
+      <section id="skills" class="section">
         <div class="section-header">
           <h2>Keahlian</h2>
           <p>Kompetensi teknis, minat bidang, dan kemampuan kerja yang saya miliki.</p>
@@ -143,180 +92,264 @@
             </div>
           </div>
         </div>
+      </section>
+
+      <!-- Pengalaman & Karya -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Pengalaman &amp; Kegiatan</h2>
+            <p>Rekam jejak magang, organisasi, serta kepanitiaan yang pernah saya jalani.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter pengalaman">
+            <button class="filter-btn active" data-filter="sertifikasi">Sertifikasi</button>
+            <button class="filter-btn" data-filter="kegiatan">Kepanitiaan &amp; Pelatihan</button>
+            <button class="filter-btn" data-filter="magang">Magang</button>
+            <button class="filter-btn" data-filter="organisasi">Organisasi</button>
+          </div>
+          <div class="projects-grid">
+            <!-- 1. Magang -->
+            <article class="project-card" data-category="magang">
+              <div class="project-thumb">Foto Kegiatan (2026)</div>
+              <div class="project-body">
+                <span class="project-cat">Magang</span>
+                <h3>Intern — PT TradePro Penasehat Berjangka</h3>
+                <p>Mengikuti program magang industri untuk memperdalam pemahaman praktik bisnis, pasar berjangka, dan
+                  analisis pasar.</p>
+                <div class="tags">
+                  <span>Magang</span>
+                  <span>Investasi</span>
+                  <span>2026</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. KSPM GIBEI UNIMED -->
+            <article class="project-card" data-category="organisasi">
+              <div class="project-thumb">Foto Kegiatan</div>
+              <div class="project-body">
+                <span class="project-cat">Organisasi</span>
+                <h3>KSPM GIBEI UNIMED</h3>
+                <p>Anggota Kelompok Studi Pasar Modal (KSPM) Galeri Investasi BEI UNIMED yang berfokus pada literasi dan
+                  praktik pasar modal.</p>
+                <div class="tags">
+                  <span>Pasar Modal</span>
+                  <span>Organisasi</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. IMASS UNIMED -->
+            <article class="project-card" data-category="organisasi">
+              <div class="project-thumb">Foto Kegiatan (2026)</div>
+              <div class="project-body">
+                <span class="project-cat">Organisasi</span>
+                <h3>IMASS UNIMED — Divisi Akademik</h3>
+                <p>Berperan aktif dalam Divisi Akademik IMASS UNIMED untuk mendukung program pengembangan akademik
+                  mahasiswa.</p>
+                <div class="tags">
+                  <span>Divisi Akademik</span>
+                  <span>2026</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. KKN Berdampak -->
+            <article class="project-card" data-category="kegiatan">
+              <div class="project-thumb">Foto Kegiatan (2026)</div>
+              <div class="project-body">
+                <span class="project-cat">Kepanitiaan &amp; Pengabdian</span>
+                <h3>KKN Berdampak Desa Cinta Dame — Wakil Ketua</h3>
+                <p>Menjabat sebagai Wakil Ketua KKN Berdampak di Desa Cinta Dame Simanindo, Samosir, mengoordinasikan
+                  program kerja masyarakat.</p>
+                <div class="tags">
+                  <span>Kepemimpinan</span>
+                  <span>Samosir</span>
+                  <span>2026</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. Seminar Safe Investing -->
+            <article class="project-card" data-category="kegiatan">
+              <div class="project-thumb">Foto Kegiatan (2025)</div>
+              <div class="project-body">
+                <span class="project-cat">Kepanitiaan</span>
+                <h3>Seminar Safe Investing, Cool Future — Panitia</h3>
+                <p>Panitia Seminar Pasar Modal bertajuk <em>Safe Investing, Cool Future: The Capital Market, Gen Z
+                    Edition</em>.</p>
+                <div class="tags">
+                  <span>Pasar Modal</span>
+                  <span>Panitia</span>
+                  <span>2025</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. SIAPBIK Bank Indonesia -->
+            <article class="project-card" data-category="kegiatan">
+              <div class="project-thumb">Foto Kegiatan (2024)</div>
+              <div class="project-body">
+                <span class="project-cat">Pelatihan</span>
+                <h3>Training of Trainers SIAPBIK Bank Indonesia — Trainer</h3>
+                <p>Berperan sebagai Trainer dalam program Training of Trainers SIAPBIK yang diselenggarakan oleh Bank
+                  Indonesia.</p>
+                <div class="tags">
+                  <span>Bank Indonesia</span>
+                  <span>Trainer</span>
+                  <span>2024</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 7. Sekolah Pasar Modal BEI -->
+            <article class="project-card" data-category="kegiatan">
+              <div class="project-thumb">Foto Kegiatan (2025)</div>
+              <div class="project-body">
+                <span class="project-cat">Pelatihan</span>
+                <h3>Sekolah Pasar Modal BEI — Peserta</h3>
+                <p>Mengikuti pelatihan Sekolah Pasar Modal Bursa Efek Indonesia untuk memahami mekanisme investasi saham
+                  dan instrumen keuangan.</p>
+                <div class="tags">
+                  <span>BEI</span>
+                  <span>Investasi</span>
+                  <span>2025</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 8. Webinar Nasional APPSAI -->
+            <article class="project-card" data-category="kegiatan">
+              <div class="project-thumb">
+                <img src="appsai.jpeg" alt="Sertifikat Webinar Nasional APSSAI" />
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Pelatihan / Webinar</span>
+                <h3>Webinar Nasional APSSAI — Peserta (3 SKP)</h3>
+                <p>Peserta Webinar Nasional bertema <em>Emerging Issues in Sustainability Accounting: ESG Disclosure,
+                    Carbon Accounting, Greenwashing, and Corporate Value</em> (30 September 2026).</p>
+                <div class="tags">
+                  <span>Webinar Nasional</span>
+                  <span>ESG &amp; Sustainability</span>
+                  <span>2026</span>
+                </div>
+                <div style="margin-top: 1rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                  <a href="appsai.jpeg" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Lihat
+                    Sertifikat</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 9. Sertifikasi IBM SkillsBuild -->
+            <article class="project-card" data-category="sertifikasi">
+              <div class="project-thumb">
+                <img src="sertifikat-ibm.png" alt="Sertifikat IBM SkillsBuild Getting Started with Data" />
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Sertifikasi</span>
+                <h3>Getting Started with Data — IBM SkillsBuild</h3>
+                <p>Menyelesaikan program kredensial dasar analisis dan pengelolaan data dari IBM SkillsBuild (11
+                  Desember
+                  2026).</p>
+                <div class="tags">
+                  <span>IBM SkillsBuild</span>
+                  <span>Data</span>
+                  <span>2026</span>
+                </div>
+                <div style="margin-top: 1rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                  <a href="sertifikat.pdf" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Lihat
+                    Sertifikat</a>
+                  <a href="https://www.credly.com/badges/54477960-f465-4447-9a1e-7e570bd0999b" target="_blank"
+                    rel="noopener" class="btn btn-primary btn-sm">Verifikasi Credly</a>
+                </div>
+              </div>
+            </article>
+          </div>
+      </section>
+    </div>
+
+    <aside class="hero-sidebar">
+      <div class="hero-card">
+        <div class="hero-card-cover" aria-hidden="true"></div>
+        <div class="hero-card-body">
+          <img src="pp.jpeg" alt="Foto Profil Josua Delpiero Sidebang" class="avatar-photo" />
+          <div class="info-list">
+            <div class="info-item">
+              <span class="info-label">Pendidikan</span>
+              <span class="info-value">S1 Bisnis Digital UNIMED</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Lokasi</span>
+              <span class="info-value">Percut Sei Tuan, Indonesia</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Email</span>
+              <span class="info-value">josuadelpiero20@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Telepon</span>
+              <span class="info-value">+62 882 6296 1006</span>
+            </div>
+          </div>
+        </div>
       </div>
-    </section>
 
-    <!-- Pengalaman & Karya -->
-    <section id="projects" class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Pengalaman &amp; Kegiatan</h2>
-          <p>Rekam jejak magang, organisasi, serta kepanitiaan yang pernah saya jalani.</p>
-        </div>
-        <div class="filter-bar" role="group" aria-label="Filter pengalaman">
-          <button class="filter-btn active" data-filter="all">Semua</button>
-          <button class="filter-btn" data-filter="magang">Magang</button>
-          <button class="filter-btn" data-filter="organisasi">Organisasi</button>
-          <button class="filter-btn" data-filter="kegiatan">Kepanitiaan &amp; Pelatihan</button>
-          <button class="filter-btn" data-filter="sertifikasi">Sertifikasi</button>
-        </div>
-        <div class="projects-grid">
-          <!-- 1. Magang -->
-          <article class="project-card" data-category="magang">
-            <div class="project-thumb">Foto Kegiatan (2026)</div>
-            <div class="project-body">
-              <span class="project-cat">Magang</span>
-              <h3>Intern — PT TradePro Penasehat Berjangka</h3>
-              <p>Mengikuti program magang industri untuk memperdalam pemahaman praktik bisnis, pasar berjangka, dan
-                analisis pasar.</p>
-              <div class="tags">
-                <span>Magang</span>
-                <span>Investasi</span>
-                <span>2026</span>
-              </div>
-            </div>
-          </article>
+      <div class="contact-links-card">
+        <a href="https://www.linkedin.com/in/josua-delpiero-sidebang/" target="_blank" rel="noopener" class="contact-link-item">
+          <span class="contact-link-left">
+            <span class="contact-icon contact-icon-li" aria-hidden="true">in</span>
+            <span class="contact-name">LinkedIn</span>
+          </span>
+          <span class="contact-handle">Josua Delpiero &rsaquo;</span>
+        </a>
+        <a href="https://www.instagram.com/joosdbg" target="_blank" rel="noopener" class="contact-link-item">
+          <span class="contact-link-left">
+            <span class="contact-icon contact-icon-ig" aria-hidden="true">IG</span>
+            <span class="contact-name">Instagram</span>
+          </span>
+          <span class="contact-handle">@joosdbg &rsaquo;</span>
+        </a>
+        <a href="mailto:josuadelpiero20@gmail.com" class="contact-link-item">
+          <span class="contact-link-left">
+            <span class="contact-icon contact-icon-mail" aria-hidden="true">M</span>
+            <span class="contact-name">Email</span>
+          </span>
+          <span class="contact-handle">Gmail &rsaquo;</span>
+        </a>
+        <a href="https://wa.me/6288262961006" target="_blank" rel="noopener" class="contact-link-item">
+          <span class="contact-link-left">
+            <span class="contact-icon contact-icon-wa" aria-hidden="true">WA</span>
+            <span class="contact-name">WhatsApp</span>
+          </span>
+          <span class="contact-handle">+62 882 6296 1006 &rsaquo;</span>
+        </a>
+        <a href="https://lynk.id/josmiley" target="_blank" rel="noopener" class="contact-link-item">
+          <span class="contact-link-left">
+            <span class="contact-icon contact-icon-lynk" aria-hidden="true">LY</span>
+            <span class="contact-name">Lynk.id</span>
+          </span>
+          <span class="contact-handle">josmiley &rsaquo;</span>
+        </a>
+      </div>
 
-          <!-- 2. KSPM GIBEI UNIMED -->
-          <article class="project-card" data-category="organisasi">
-            <div class="project-thumb">Foto Kegiatan</div>
-            <div class="project-body">
-              <span class="project-cat">Organisasi</span>
-              <h3>KSPM GIBEI UNIMED</h3>
-              <p>Anggota Kelompok Studi Pasar Modal (KSPM) Galeri Investasi BEI UNIMED yang berfokus pada literasi dan
-                praktik pasar modal.</p>
-              <div class="tags">
-                <span>Pasar Modal</span>
-                <span>Organisasi</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- 3. IMASS UNIMED -->
-          <article class="project-card" data-category="organisasi">
-            <div class="project-thumb">Foto Kegiatan (2026)</div>
-            <div class="project-body">
-              <span class="project-cat">Organisasi</span>
-              <h3>IMASS UNIMED — Divisi Akademik</h3>
-              <p>Berperan aktif dalam Divisi Akademik IMASS UNIMED untuk mendukung program pengembangan akademik
-                mahasiswa.</p>
-              <div class="tags">
-                <span>Divisi Akademik</span>
-                <span>2026</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- 4. KKN Berdampak -->
-          <article class="project-card" data-category="kegiatan">
-            <div class="project-thumb">Foto Kegiatan (2026)</div>
-            <div class="project-body">
-              <span class="project-cat">Kepanitiaan &amp; Pengabdian</span>
-              <h3>KKN Berdampak Desa Cinta Dame — Wakil Ketua</h3>
-              <p>Menjabat sebagai Wakil Ketua KKN Berdampak di Desa Cinta Dame Simanindo, Samosir, mengoordinasikan
-                program kerja masyarakat.</p>
-              <div class="tags">
-                <span>Kepemimpinan</span>
-                <span>Samosir</span>
-                <span>2026</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- 5. Seminar Safe Investing -->
-          <article class="project-card" data-category="kegiatan">
-            <div class="project-thumb">Foto Kegiatan (2025)</div>
-            <div class="project-body">
-              <span class="project-cat">Kepanitiaan</span>
-              <h3>Seminar Safe Investing, Cool Future — Panitia</h3>
-              <p>Panitia Seminar Pasar Modal bertajuk <em>Safe Investing, Cool Future: The Capital Market, Gen Z
-                  Edition</em>.</p>
-              <div class="tags">
-                <span>Pasar Modal</span>
-                <span>Panitia</span>
-                <span>2025</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- 6. SIAPBIK Bank Indonesia -->
-          <article class="project-card" data-category="kegiatan">
-            <div class="project-thumb">Foto Kegiatan (2024)</div>
-            <div class="project-body">
-              <span class="project-cat">Pelatihan</span>
-              <h3>Training of Trainers SIAPBIK Bank Indonesia — Trainer</h3>
-              <p>Berperan sebagai Trainer dalam program Training of Trainers SIAPBIK yang diselenggarakan oleh Bank
-                Indonesia.</p>
-              <div class="tags">
-                <span>Bank Indonesia</span>
-                <span>Trainer</span>
-                <span>2024</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- 7. Sekolah Pasar Modal BEI -->
-          <article class="project-card" data-category="kegiatan">
-            <div class="project-thumb">Foto Kegiatan (2025)</div>
-            <div class="project-body">
-              <span class="project-cat">Pelatihan</span>
-              <h3>Sekolah Pasar Modal BEI — Peserta</h3>
-              <p>Mengikuti pelatihan Sekolah Pasar Modal Bursa Efek Indonesia untuk memahami mekanisme investasi saham
-                dan instrumen keuangan.</p>
-              <div class="tags">
-                <span>BEI</span>
-                <span>Investasi</span>
-                <span>2025</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- 8. Webinar Nasional APPSAI -->
-          <article class="project-card" data-category="kegiatan">
-            <div class="project-thumb">
-              <img src="appsai.jpeg" alt="Sertifikat Webinar Nasional APSSAI" />
-            </div>
-            <div class="project-body">
-              <span class="project-cat">Pelatihan / Webinar</span>
-              <h3>Webinar Nasional APSSAI — Peserta (3 SKP)</h3>
-              <p>Peserta Webinar Nasional bertema <em>Emerging Issues in Sustainability Accounting: ESG Disclosure,
-                  Carbon Accounting, Greenwashing, and Corporate Value</em> (30 September 2026).</p>
-              <div class="tags">
-                <span>Webinar Nasional</span>
-                <span>ESG &amp; Sustainability</span>
-                <span>2026</span>
-              </div>
-              <div style="margin-top: 1rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
-                <a href="appsai.jpeg" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Lihat
-                  Sertifikat</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 9. Sertifikasi IBM SkillsBuild -->
-          <article class="project-card" data-category="sertifikasi">
-            <div class="project-thumb">IBM SkillsBuild (2026)</div>
-            <div class="project-body">
-              <span class="project-cat">Sertifikasi</span>
-              <h3>Getting Started with Data — IBM SkillsBuild</h3>
-              <p>Menyelesaikan program kredensial dasar analisis dan pengelolaan data dari IBM SkillsBuild (11 Desember
-                2026).</p>
-              <div class="tags">
-                <span>IBM SkillsBuild</span>
-                <span>Data</span>
-                <span>2026</span>
-              </div>
-              <div style="margin-top: 1rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
-                <a href="sertifikat.pdf" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Lihat
-                  Sertifikat</a>
-                <a href="https://www.credly.com/badges/54477960-f465-4447-9a1e-7e570bd0999b" target="_blank"
-                  rel="noopener" class="btn btn-primary btn-sm">Verifikasi Credly</a>
-              </div>
-            </div>
-          </article>
+      <div class="at-a-glance-card">
+        <h3>Ringkasan</h3>
+        <div class="glance-grid">
+          <div class="glance-item">
+            <span class="glance-num">1</span>
+            <span class="glance-label">Program Magang</span>
+          </div>
+          <div class="glance-item">
+            <span class="glance-num">2</span>
+            <span class="glance-label">Organisasi</span>
+          </div>
+          <div class="glance-item">
+            <span class="glance-num">5+</span>
+            <span class="glance-label">Pelatihan &amp; Serti</span>
+          </div>
         </div>
       </div>
-    </section>
+    </aside>
   </main>
 
   <footer class="footer">
