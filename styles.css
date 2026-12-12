@@ -700,6 +700,15 @@ body {
     order: -1;
     width: 100%;
   }
+
+  .main-column .container {
+    padding: 0;
+  }
+
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (max-width: 768px) {
