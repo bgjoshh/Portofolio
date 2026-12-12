@@ -183,6 +183,7 @@ body {
   color: var(--text-muted);
   margin-bottom: 2rem;
   max-width: 560px;
+  text-align: justify;
 }
 
 .hero-actions {
